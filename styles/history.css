@@ -55,10 +55,18 @@
   background: var(--color-bg-page);
 }
 
-/* Card: fixed to the panel's inset, so the list has a fixed height to scroll in */
+/* Card: fixed to the panel's inset, so the list has a fixed height to scroll in.
+   It fills the band between the rules until it reaches its Figma width (a
+   695px gallery image + 32px padding each side), then stops growing and sits
+   centered on the middle gridline; the panel's band and hairlines still run
+   rule to rule. Keeps the images at (or below) their native size on wide and
+   ultrawide displays instead of upscaling them 2-4x. */
 .history-card {
+  --history-card-max: calc(695px + 64px);
   position: absolute;
   inset: 32px;
+  max-width: var(--history-card-max);
+  margin-inline: auto;
   display: flex;
   flex-direction: column;
 }
