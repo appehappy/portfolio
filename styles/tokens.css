@@ -91,7 +91,7 @@
   --letter-spacing-body: 0;
 
   /* Layout */
-  --border-width: 32px; /* Thick frame border */
+  --border-width: 24px; /* Thick frame border */
   --content-max-width: 40rem; /* Maintains left-aligned column */
   --content-padding: 48px; /* Padding inside page frame */
   --gridline-spacing: 2rem; /* Spacing between decorative gridlines */
